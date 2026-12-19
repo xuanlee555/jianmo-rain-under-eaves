@@ -38,3 +38,11 @@ bash source/encode.sh
 ## 归档范围
 
 雨落精修版为制作中的源码快照。水体和树影缓存须重算。不含视频、渲染帧序列、日志、虚拟环境、已安装的包和可再生缓存。
+
+## 许可与素材
+
+[MIT 许可](LICENSE)适用于本项目的原创代码。分发代码时请保留版权和许可全文。
+
+雨链、庭院和树木由各版建模脚本生成，水流和树影依赖模拟。声音由程序拟音和混音生成。场景文件、模拟初态、缓存和独立音轨未另授 MIT 许可。参考照片未打包，旧版文档提到的完整缓存与成片需自行重建。
+
+`vendor/blender/` 中的辅助脚本来自 [Scenario Blender](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender)，© 2026 Scenario Inc.，随附[原始 MIT 许可](vendor/blender/LICENSE)。
